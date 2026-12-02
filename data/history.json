@@ -120,6 +120,24 @@
         "mid": 46.666666666666664,
         "small": 78.33333333333333
       }
+    },
+    {
+      "date": "2026-12-02",
+      "valuation": {
+        "large": "Below-normal valuation",
+        "mid": "Broadly fair",
+        "small": "Above normal"
+      },
+      "pe": {
+        "large": 20.44,
+        "mid": 28.49,
+        "small": 32.74
+      },
+      "pe_5y_percentile": {
+        "large": 20.338983050847457,
+        "mid": 47.45762711864407,
+        "small": 86.44067796610169
+      }
     }
   ]
 }
