@@ -1,30 +1,30 @@
 {
   "methodology_version": "4.3",
-  "generated_at": "2026-12-02T10:51:04.241094+00:00",
-  "as_of": "2026-12-02",
+  "generated_at": "2026-12-16T21:03:57.969478+00:00",
+  "as_of": "2026-12-16",
   "model_note": "Core valuation uses the same 5Y monthly P/E and P/B percentile methodology for Large, Mid and Small, plus relative P/E premium for Mid/Small. IndexPE daily P/E is validation-only. If live core P/E/P/B history is unavailable, no current valuation condition is issued. Equity-bond spread, earnings trend and ROE proxy validate the read; technicals, breadth, flows and external consensus are informational only.",
   "segments": {
     "large": {
       "label": "Large Cap",
       "index": "Nifty 100",
-      "pe": 20.44,
-      "pb": 3.24,
-      "dividend_yield": 1.32,
-      "pe_5y_percentile": 20.338983050847457,
+      "pe": 20.24,
+      "pb": 3.2,
+      "dividend_yield": 1.33,
+      "pe_5y_percentile": 13.333333333333334,
       "pe_percentile_basis": "5Y monthly medians from WealthTicker/NSE-derived tables; current observation excluded",
-      "pb_5y_percentile": 11.864406779661017,
+      "pb_5y_percentile": 8.333333333333334,
       "pb_percentile_basis": "5Y monthly medians from WealthTicker/NSE-derived tables, current observation excluded",
-      "div_yield_expensiveness_percentile": 54.23728813559322,
+      "div_yield_expensiveness_percentile": 45.0,
       "relative_pe_vs_large": null,
       "relative_pe_median": null,
       "relative_premium_5y_percentile": null,
-      "earnings_yield_pct": 4.892367906066536,
-      "roe_proxy_pct": 15.851272015655576,
-      "earnings_growth_1y_pct": 8.3068364589161,
-      "earnings_cagr_3y_pct": 13.13944914483265,
+      "earnings_yield_pct": 4.940711462450594,
+      "roe_proxy_pct": 15.8102766798419,
+      "earnings_growth_1y_pct": 10.991703844064272,
+      "earnings_cagr_3y_pct": 12.309781888507132,
       "earnings_validation": {
-        "growth_1y_pct": 8.3068364589161,
-        "cagr_3y_pct": 13.13944914483265,
+        "growth_1y_pct": 10.991703844064272,
+        "cagr_3y_pct": 12.309781888507132,
         "status": "live",
         "validation": [
           {
@@ -37,7 +37,7 @@
           },
           {
             "check": "indexpe_5y_reference_available",
-            "reference_5y_cagr_pct": 12.23,
+            "reference_5y_cagr_pct": 12.22,
             "pass": true
           }
         ],
@@ -45,32 +45,32 @@
       },
       "trend": {
         "level": null,
-        "dma50": 24792.01,
-        "dma200": 24949.71,
+        "dma50": 25358.85,
+        "dma200": 24967.69,
         "vs_50dma_pct": null,
         "vs_200dma_pct": null,
-        "positive_stocks": 27.0,
+        "positive_stocks": 28.0,
         "negative_stocks": 72.0,
-        "neutral_stocks": 1.0
+        "neutral_stocks": 0.0
       },
       "breadth": {
-        "above_50dma_pct": 78.0,
-        "above_200dma_pct": 70.0,
+        "above_50dma_pct": 80.0,
+        "above_200dma_pct": 72.0,
         "status": "live",
         "proxy_index": "Nifty 50",
         "source": "https://in.tradingview.com/markets/indices/"
       },
       "_wealth": {
-        "pe": 20.44,
-        "pb": 3.24,
-        "dividend_yield": 1.32,
-        "reported_pe_percentile": 35.0,
+        "pe": 20.24,
+        "pb": 3.2,
+        "dividend_yield": 1.33,
+        "reported_pe_percentile": 32.0,
         "relative_pe_vs_nifty50": null,
         "relative_pe_median_vs_nifty50": null,
-        "pe_5y_percentile_monthly": 20.338983050847457,
-        "pb_5y_percentile": 11.864406779661017,
+        "pe_5y_percentile_monthly": 13.333333333333334,
+        "pb_5y_percentile": 8.333333333333334,
         "pb_percentile_basis": "5Y monthly medians from WealthTicker/NSE-derived tables, current observation excluded",
-        "dy_5y_expensiveness_percentile": 54.23728813559322,
+        "dy_5y_expensiveness_percentile": 45.0,
         "pe_monthly_5y": [
           24.66,
           22.3,
@@ -131,7 +131,7 @@
           19.64,
           18.95,
           20.01,
-          20.44
+          20.43
         ],
         "pb_monthly_5y": [
           4.49,
@@ -257,43 +257,43 @@
           1.36,
           1.32
         ],
-        "as_of_text": "1 Dec 2026"
+        "as_of_text": "16 Dec 2026"
       },
       "_indexpe": {
         "source": "https://indexpe.in/nifty-100",
         "status": "live",
-        "pe": 20.44,
-        "pe_5y_median": 22.11,
-        "pe_5y_percentile_daily": 16.0,
+        "pe": 20.24,
+        "pe_5y_median": 22.07,
+        "pe_5y_percentile_daily": 12.0,
         "pe_daily_observations": null,
-        "earnings_cagr_5y_pct": 12.23,
-        "as_of_text": "1 Dec 2026"
+        "earnings_cagr_5y_pct": 12.22,
+        "as_of_text": "16 Dec 2026"
       },
-      "equity_bond_spread_pp": -2.3876320939334645,
+      "equity_bond_spread_pp": -2.399288537549406,
       "core_valuation_status": "live",
       "valuation_condition": "Below-normal valuation"
     },
     "mid": {
       "label": "Mid Cap",
       "index": "Nifty Midcap 150",
-      "pe": 28.49,
-      "pb": 4.02,
-      "dividend_yield": 0.91,
-      "pe_5y_percentile": 47.45762711864407,
+      "pe": 28.13,
+      "pb": 3.97,
+      "dividend_yield": 0.92,
+      "pe_5y_percentile": 46.666666666666664,
       "pe_percentile_basis": "5Y monthly medians from WealthTicker/NSE-derived tables; current observation excluded",
-      "pb_5y_percentile": 42.3728813559322,
+      "pb_5y_percentile": 41.666666666666664,
       "pb_percentile_basis": "5Y monthly medians from WealthTicker/NSE-derived tables, current observation excluded",
-      "div_yield_expensiveness_percentile": 40.67796610169491,
-      "relative_pe_vs_large": 1.393835616438356,
+      "div_yield_expensiveness_percentile": 40.0,
+      "relative_pe_vs_large": 1.3898221343873518,
       "relative_pe_median": 1.444990176817289,
       "relative_premium_5y_percentile": 45.76271186440678,
-      "earnings_yield_pct": 3.5100035100035103,
-      "roe_proxy_pct": 14.110214110214109,
-      "earnings_growth_1y_pct": 17.841391991116893,
-      "earnings_cagr_3y_pct": 8.116044872754236,
+      "earnings_yield_pct": 3.5549235691432637,
+      "roe_proxy_pct": 14.113046569498758,
+      "earnings_growth_1y_pct": 21.905927909335922,
+      "earnings_cagr_3y_pct": 7.449047244735052,
       "earnings_validation": {
-        "growth_1y_pct": 17.841391991116893,
-        "cagr_3y_pct": 8.116044872754236,
+        "growth_1y_pct": 21.905927909335922,
+        "cagr_3y_pct": 7.449047244735052,
         "status": "live",
         "validation": [
           {
@@ -314,32 +314,32 @@
       },
       "trend": {
         "level": null,
-        "dma50": 22039.45,
-        "dma200": 22225.31,
+        "dma50": 22145.19,
+        "dma200": 22264.79,
         "vs_50dma_pct": null,
         "vs_200dma_pct": null,
-        "positive_stocks": 29.0,
-        "negative_stocks": 120.0,
+        "positive_stocks": 41.0,
+        "negative_stocks": 108.0,
         "neutral_stocks": 0.0
       },
       "breadth": {
-        "above_50dma_pct": 61.0,
+        "above_50dma_pct": 56.0,
         "above_200dma_pct": 49.0,
         "status": "live",
         "proxy_index": "Nifty MidCap",
         "source": "https://in.tradingview.com/markets/indices/"
       },
       "_wealth": {
-        "pe": 28.49,
-        "pb": 4.02,
-        "dividend_yield": 0.91,
-        "reported_pe_percentile": 30.0,
+        "pe": 28.13,
+        "pb": 3.97,
+        "dividend_yield": 0.92,
+        "reported_pe_percentile": 28.0,
         "relative_pe_vs_nifty50": null,
         "relative_pe_median_vs_nifty50": null,
-        "pe_5y_percentile_monthly": 47.45762711864407,
-        "pb_5y_percentile": 42.3728813559322,
+        "pe_5y_percentile_monthly": 46.666666666666664,
+        "pb_5y_percentile": 41.666666666666664,
         "pb_percentile_basis": "5Y monthly medians from WealthTicker/NSE-derived tables, current observation excluded",
-        "dy_5y_expensiveness_percentile": 40.67796610169491,
+        "dy_5y_expensiveness_percentile": 40.0,
         "pe_monthly_5y": [
           31.02,
           27.83,
@@ -400,7 +400,7 @@
           28.57,
           27.88,
           28.01,
-          28.49
+          28.32
         ],
         "pb_monthly_5y": [
           4.17,
@@ -462,7 +462,7 @@
           4.27,
           3.77,
           3.96,
-          4.02
+          4.0
         ],
         "dy_monthly_5y": [
           0.89,
@@ -526,43 +526,43 @@
           0.93,
           0.91
         ],
-        "as_of_text": "1 Dec 2026"
+        "as_of_text": "16 Dec 2026"
       },
       "_indexpe": {
         "source": "https://indexpe.in/nifty-midcap-150",
         "status": "live",
-        "pe": 28.49,
-        "pe_5y_median": 29.19,
+        "pe": 28.13,
+        "pe_5y_median": 29.02,
         "pe_5y_percentile_daily": null,
         "pe_daily_observations": null,
         "earnings_cagr_5y_pct": 16.18,
-        "as_of_text": "1 Dec 2026"
+        "as_of_text": "16 Dec 2026"
       },
-      "equity_bond_spread_pp": -3.76999648999649,
+      "equity_bond_spread_pp": -3.785076430856736,
       "core_valuation_status": "live",
       "valuation_condition": "Broadly fair"
     },
     "small": {
       "label": "Small Cap",
       "index": "Nifty Smallcap 250",
-      "pe": 32.74,
-      "pb": 3.5,
+      "pe": 32.38,
+      "pb": 3.46,
       "dividend_yield": 0.74,
-      "pe_5y_percentile": 86.44067796610169,
+      "pe_5y_percentile": 81.66666666666667,
       "pe_percentile_basis": "5Y monthly medians from WealthTicker/NSE-derived tables; current observation excluded",
-      "pb_5y_percentile": 45.76271186440678,
+      "pb_5y_percentile": 41.666666666666664,
       "pb_percentile_basis": "5Y monthly medians from WealthTicker/NSE-derived tables, current observation excluded",
       "div_yield_expensiveness_percentile": 76.27118644067797,
-      "relative_pe_vs_large": 1.601761252446184,
+      "relative_pe_vs_large": 1.5998023715415022,
       "relative_pe_median": 1.2450716845878136,
       "relative_premium_5y_percentile": 89.83050847457628,
-      "earnings_yield_pct": 3.054367745876603,
-      "roe_proxy_pct": 10.69028711056811,
-      "earnings_growth_1y_pct": -5.448315674438864,
-      "earnings_cagr_3y_pct": 2.4492924517415915,
+      "earnings_yield_pct": 3.088326127239036,
+      "roe_proxy_pct": 10.685608400247066,
+      "earnings_growth_1y_pct": -2.1205254129076367,
+      "earnings_cagr_3y_pct": 1.9001094500562088,
       "earnings_validation": {
-        "growth_1y_pct": -5.448315674438864,
-        "cagr_3y_pct": 2.4492924517415915,
+        "growth_1y_pct": -2.1205254129076367,
+        "cagr_3y_pct": 1.9001094500562088,
         "status": "live",
         "validation": [
           {
@@ -575,7 +575,7 @@
           },
           {
             "check": "indexpe_5y_reference_available",
-            "reference_5y_cagr_pct": 11.68,
+            "reference_5y_cagr_pct": 11.73,
             "pass": true
           }
         ],
@@ -583,30 +583,30 @@
       },
       "trend": {
         "level": null,
-        "dma50": 17616.61,
-        "dma200": 17142.78,
+        "dma50": 17630.46,
+        "dma200": 17249.96,
         "vs_50dma_pct": null,
         "vs_200dma_pct": null,
-        "positive_stocks": 69.0,
-        "negative_stocks": 179.0,
+        "positive_stocks": 75.0,
+        "negative_stocks": 172.0,
         "neutral_stocks": 1.0
       },
       "breadth": {
-        "above_50dma_pct": 55.0,
-        "above_200dma_pct": 53.0,
+        "above_50dma_pct": 53.0,
+        "above_200dma_pct": 48.0,
         "status": "live",
         "proxy_index": "Nifty SmallCap",
         "source": "https://in.tradingview.com/markets/indices/"
       },
       "_wealth": {
-        "pe": 32.74,
-        "pb": 3.5,
+        "pe": 32.38,
+        "pb": 3.46,
         "dividend_yield": 0.74,
-        "reported_pe_percentile": 51.0,
+        "reported_pe_percentile": 49.0,
         "relative_pe_vs_nifty50": null,
         "relative_pe_median_vs_nifty50": null,
-        "pe_5y_percentile_monthly": 86.44067796610169,
-        "pb_5y_percentile": 45.76271186440678,
+        "pe_5y_percentile_monthly": 81.66666666666667,
+        "pb_5y_percentile": 41.666666666666664,
         "pb_percentile_basis": "5Y monthly medians from WealthTicker/NSE-derived tables, current observation excluded",
         "dy_5y_expensiveness_percentile": 76.27118644067797,
         "pe_monthly_5y": [
@@ -669,7 +669,7 @@
           33.74,
           33.77,
           32.11,
-          32.74
+          32.65
         ],
         "pb_monthly_5y": [
           3.9,
@@ -731,7 +731,7 @@
           3.46,
           3.37,
           3.42,
-          3.5
+          3.49
         ],
         "dy_monthly_5y": [
           0.84,
@@ -795,63 +795,63 @@
           0.76,
           0.74
         ],
-        "as_of_text": "1 Dec 2026"
+        "as_of_text": "16 Dec 2026"
       },
       "_indexpe": {
         "source": "https://indexpe.in/nifty-smallcap-250",
         "status": "live",
-        "pe": 32.74,
-        "pe_5y_median": 28.3,
+        "pe": 32.38,
+        "pe_5y_median": 28.31,
         "pe_5y_percentile_daily": null,
         "pe_daily_observations": null,
-        "earnings_cagr_5y_pct": 11.68,
-        "as_of_text": "1 Dec 2026"
+        "earnings_cagr_5y_pct": 11.73,
+        "as_of_text": "16 Dec 2026"
       },
-      "equity_bond_spread_pp": -4.225632254123397,
+      "equity_bond_spread_pp": -4.251673872760964,
       "core_valuation_status": "live",
       "valuation_condition": "Above normal"
     }
   },
   "gsec_10y": {
-    "yield_pct": 7.28,
+    "yield_pct": 7.34,
     "source": "https://www.rbi.org.in/Scripts/BS_NSDPDisplay.aspx?param=4",
     "status": "live"
   },
   "references": {
     "nifty50": {
       "level": null,
-      "dma50": 23808.64,
-      "dma200": 24002.91,
+      "dma50": 24431.49,
+      "dma200": 24007.79,
       "vs_50dma_pct": null,
       "vs_200dma_pct": null,
-      "positive_stocks": 10.0,
-      "negative_stocks": 39.0,
-      "neutral_stocks": 1.0,
-      "breadth_50dma_pct": 78.0,
-      "breadth_200dma_pct": 70.0
+      "positive_stocks": 13.0,
+      "negative_stocks": 37.0,
+      "neutral_stocks": 0.0,
+      "breadth_50dma_pct": 80.0,
+      "breadth_200dma_pct": 72.0
     },
     "nifty500": {
       "level": null,
-      "dma50": 22743.34,
-      "dma200": 22820.74,
+      "dma50": 23122.25,
+      "dma200": 22854.47,
       "vs_50dma_pct": null,
       "vs_200dma_pct": null,
-      "positive_stocks": 125.0,
-      "negative_stocks": 371.0,
-      "neutral_stocks": 2.0,
-      "breadth_50dma_pct": 58.0,
+      "positive_stocks": 144.0,
+      "negative_stocks": 352.0,
+      "neutral_stocks": 1.0,
+      "breadth_50dma_pct": 54.0,
       "breadth_200dma_pct": 48.0
     }
   },
   "fii_dii": {
-    "latest_fii": 604.06,
-    "latest_dii": -119.36,
-    "fii_5d": 18866.17,
-    "dii_5d": 6668.11,
+    "latest_fii": 1984.41,
+    "latest_dii": -426.36,
+    "fii_5d": 9335.710000000001,
+    "dii_5d": 3126.73,
     "fii_20d": null,
     "dii_20d": null,
-    "fii_mtd": 604.06,
-    "dii_mtd": -119.36,
+    "fii_mtd": 1648.800000000001,
+    "dii_mtd": 21457.51,
     "rows_available": 10,
     "window_20d_complete": false,
     "mtd_complete": true,
@@ -869,17 +869,17 @@
           "Fair": 0,
           "Mixed/Fair": 0,
           "Expensive": 0,
-          "No explicit view": 2
+          "No explicit view": 3
         },
         "direction_counts": {
           "Constructive": 0,
           "Neutral/Selective": 0,
           "Mixed": 0,
           "Cautious": 1,
-          "No explicit view": 1
+          "No explicit view": 2
         },
-        "current_sources": 2,
-        "stale_or_archive_sources": 3,
+        "current_sources": 3,
+        "stale_or_archive_sources": 2,
         "total_sources": 10,
         "valuation_directional_votes": 0,
         "direction_directional_votes": 1,
@@ -893,17 +893,17 @@
           "Fair": 0,
           "Mixed/Fair": 0,
           "Expensive": 0,
-          "No explicit view": 2
+          "No explicit view": 3
         },
         "direction_counts": {
           "Constructive": 0,
           "Neutral/Selective": 0,
           "Mixed": 0,
           "Cautious": 0,
-          "No explicit view": 2
+          "No explicit view": 3
         },
-        "current_sources": 2,
-        "stale_or_archive_sources": 3,
+        "current_sources": 3,
+        "stale_or_archive_sources": 2,
         "total_sources": 10,
         "valuation_directional_votes": 0,
         "direction_directional_votes": 0,
@@ -917,17 +917,17 @@
           "Fair": 0,
           "Mixed/Fair": 0,
           "Expensive": 0,
-          "No explicit view": 2
+          "No explicit view": 3
         },
         "direction_counts": {
           "Constructive": 0,
           "Neutral/Selective": 0,
           "Mixed": 0,
           "Cautious": 0,
-          "No explicit view": 2
+          "No explicit view": 3
         },
-        "current_sources": 2,
-        "stale_or_archive_sources": 3,
+        "current_sources": 3,
+        "stale_or_archive_sources": 2,
         "total_sources": 10,
         "valuation_directional_votes": 0,
         "direction_directional_votes": 0,
@@ -941,9 +941,9 @@
         "reliability": "High",
         "status": "live",
         "report_url": "https://www.franklintempletonindia.com/static/factsheet/Innerpage/Equity-Market-Snap-Shot.html",
-        "report_date": "2026-09-15",
-        "age_bucket": "stale",
-        "age_days": 78,
+        "report_date": null,
+        "age_bucket": "undated",
+        "age_days": null,
         "large": {
           "valuation": {
             "view": "No explicit view",
@@ -983,7 +983,7 @@
         "report_url": "https://www.axismf.com/efactsheet/Aug-2026/Innerpage/Hybrid-outlook.html",
         "report_date": "2026-08-15",
         "age_bucket": "archive",
-        "age_days": 109,
+        "age_days": 123,
         "large": {
           "valuation": {
             "view": "Mixed/Fair",
@@ -1020,10 +1020,10 @@
         "landing_url": "https://www.motilaloswalmf.com/motilal-oswal-edge/articles",
         "reliability": "High",
         "status": "live",
-        "report_url": "https://www.motilaloswalmf.com/content/eds-ru01/motilalfigma/modals/youtube-video",
-        "report_date": null,
-        "age_bucket": "undated",
-        "age_days": null,
+        "report_url": "https://www.motilaloswalmf.com/motilal-oswal-edge/articles/monthly-market-outlook-december-2026-by-prateek-agrawal",
+        "report_date": "2026-12-15",
+        "age_bucket": "current",
+        "age_days": 1,
         "large": {
           "valuation": {
             "view": "No explicit view",
@@ -1143,7 +1143,7 @@
         "report_url": "https://mutualfund.adityabirlacapital.com/abslamc-knowledge-centre/articles/market-outlook-november-2026",
         "report_date": "2026-11-26",
         "age_bucket": "current",
-        "age_days": 6,
+        "age_days": 20,
         "large": {
           "valuation": {
             "view": "No explicit view",
@@ -1221,9 +1221,9 @@
         "reliability": "Medium-High",
         "status": "live",
         "report_url": "https://www.plindia.com/pl-research/asset-management-companies-jul-sep26-earnings-preview-healthy-qaaum-growth-driven-by-equity/",
-        "report_date": "2026-12-01",
+        "report_date": "2026-12-16",
         "age_bucket": "current",
-        "age_days": 1,
+        "age_days": 0,
         "large": {
           "valuation": {
             "view": "No explicit view",
@@ -1302,8 +1302,8 @@
         "status": "live",
         "report_url": "https://mf.nipponindiaim.com/LearnAndInvest/MarketOutlook/September-2026/Equity-Market-Outlook.html",
         "report_date": "2026-09-15",
-        "age_bucket": "stale",
-        "age_days": 78,
+        "age_bucket": "archive",
+        "age_days": 92,
         "large": {
           "valuation": {
             "view": "No explicit view",
@@ -1418,7 +1418,7 @@
     "consensus": {
       "status": "partial",
       "role": "context",
-      "current_documents": 2,
+      "current_documents": 3,
       "total_sources": 10
     }
   },
